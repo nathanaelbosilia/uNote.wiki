@@ -1,6 +1,4 @@
-= Welcome to the uNote wiki!
-
-== http://github.com/bosilia/uNote/wiki/About[About]
+= uNote wiki!
 
 == Domain
 
